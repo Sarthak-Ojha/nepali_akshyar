@@ -2,6 +2,27 @@
 
 Nepali (Devanagari) text processing for Dart and Flutter: syllable splitting, phonetic normalization, tolerant search, and quiz answer matching.
 
+## Installation
+
+Add `nepali_akshyar` to your `pubspec.yaml`:
+
+```yaml
+dependencies:
+  nepali_akshyar: ^0.1.0
+```
+
+Or install it via the command line:
+
+```bash
+dart pub add nepali_akshyar
+```
+
+For Flutter projects:
+
+```bash
+flutter pub add nepali_akshyar
+```
+
 ## Features
 
 - **Akshyar Splitter (`split`)**: Splits Nepali words into true syllables, respecting mātrās (vowel signs), halanta conjuncts (`क्ष`, `त्र`, `ज्ञ`, `स्ते`), anusvāra, and visarga.

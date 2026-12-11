@@ -1,0 +1,8 @@
+# Analysis options for the nepali_akshyar package.
+# This is a pure Dart package (no Flutter imports), so flutter_lints is not applicable.
+# Lint rules can be configured via the dart_lints package if desired.
+
+# Example (uncomment to enable):
+# lints:
+#   - avoid_unused_imports
+#   - prefer_const_constructors
